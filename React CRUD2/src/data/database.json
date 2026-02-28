@@ -1,0 +1,109 @@
+{
+  "students": [
+    {
+      "id": "1",
+      "name": "Shah Rukh Khan",
+      "phone": "9000000001",
+      "email": "srk@gmail.com",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/Shah_Rukh_Khan_2001.jpg/250px-Shah_Rukh_Khan_2001.jpg"
+    },
+    {
+      "id": "2",
+      "name": "Deepika Padukone",
+      "phone": "9000000002",
+      "email": "deepika@gmail.com",
+      "image": "https://i.pinimg.com/736x/a4/2d/af/a42dafc43f9927a2a57a97e8b9912acd.jpg"
+    },
+    {
+      "id": "3",
+      "name": "Salman Khan",
+      "phone": "9000000003",
+      "email": "salman@gmail.com",
+      "image": "https://images.bhaskarassets.com/web2images/521/2025/11/01/1f98d2b3-f4f4-4cf6-885c-7a3db1ca8428_1761995543.jpg"
+    },
+    {
+      "id": "4",
+      "name": "Alia Bhatt",
+      "phone": "9000000004",
+      "email": "alia@gmail.com",
+      "image": "https://www.elahe.in/cdn/shop/files/114_da514ced-dc4e-4872-9f9b-926a70b8ee8c_2048x.jpg?v=1738247954"
+    },
+    {
+      "id": "5",
+      "name": "Hrithik Roshan",
+      "phone": "9000000005",
+      "email": "hrithik@gmail.com",
+      "image": "https://i.pinimg.com/736x/b1/fb/45/b1fb45f910c4eca683910ea08694fcff.jpg"
+    },
+    {
+  "id": "6",
+  "name": "Ranbir Kapoor",
+  "phone": "9000000006",
+  "email": "ranbir@gmail.com",
+  "image": "https://thepatriot.in/wp-content/uploads/2025/09/Ranbir-Kapoor.jpg"
+},
+{
+  "id": "7",
+  "name": "Katrina Kaif",
+  "phone": "9000000007",
+  "email": "katrina@gmail.com",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Katrina_Kaif_promoting_Sooryavanshi_on_KBC.jpg/250px-Katrina_Kaif_promoting_Sooryavanshi_on_KBC.jpg"
+},
+{
+  "id": "8",
+  "name": "Akshay Kumar",
+  "phone": "9000000008",
+  "email": "akshay@gmail.com",
+  "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSWJYbkWB6S-NdfPO6VFT-ddxSwv06_yFSZnA&s"
+},
+{
+  "id": "9",
+  "name": "Kiara Advani",
+  "phone": "9000000009",
+  "email": "kiara@gmail.com",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Kiara_Advani_walks_for_Shyamal-Bhumika_at_India_Couture_Week_2018_Day_4_%2803%29.jpg/250px-Kiara_Advani_walks_for_Shyamal-Bhumika_at_India_Couture_Week_2018_Day_4_%2803%29.jpg"
+},
+{
+  "id": "10",
+  "name": "Ajay Devgn",
+  "phone": "9000000010",
+  "email": "ajay@gmail.com",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/6/67/Ajay_Devgn_at_the_launch_of_MTV_Super_Fight_League.jpg"
+},
+{
+  "id": "11",
+  "name": "Shraddha Kapoor",
+  "phone": "9000000011",
+  "email": "shraddha@gmail.com",
+  "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQpdq_y9wef4IMy6nk1dnNta6nhq60GEIkFlw&s"
+},
+{
+  "id": "12",
+  "name": "Varun Dhawan",
+  "phone": "9000000012",
+  "email": "varun@gmail.com",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/7/79/Varun_Dhawan_2015.jpg"
+},
+{
+  "id": "13",
+  "name": "Kriti Sanon",
+  "phone": "9000000013",
+  "email": "kriti@gmail.com",
+  "image": "https://image.tmdb.org/t/p/w500/go8GUz7poytTvm9P9HNHQ3T84N1.jpg"
+},
+{
+  "id": "14",
+  "name": "Tiger Shroff",
+  "phone": "9000000014",
+  "email": "tiger@gmail.com",
+  "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHTUWAVwVHco4AyZDbGIMZ7GgQDJ99Sskm0Q&s"
+},
+{
+  "id": "15",
+  "name": "Anushka Sharma",
+  "phone": "9000000015",
+  "email": "anushka@gmail.com",
+  "image": "https://imageio.forbes.com/specials-images/imageserve/5aaac5954bbe6f0fa8286ca5/0x0.jpg?format=jpg&crop=2408,2409,x0,y97,safe&height=416&width=416&fit=bounds"
+}
+  ]
+}
